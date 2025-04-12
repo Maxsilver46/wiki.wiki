@@ -17,7 +17,7 @@
   Contributes to the overall design strategy and works on layouts and graphics.
 
 ### **Technical Team (T)**  
-- **S Gosh**:  
+- **Shubha**:  
   Leads technical development, ensuring proper architecture and coding practices.  
 - **Dindeswary**:  
   Focuses on coding and developing features based on the requirements.  
