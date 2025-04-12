@@ -5,15 +5,15 @@
   Responsible for gathering requirements, documenting project goals, and ensuring smooth communication between teams.
 
 ### **Quality Assurance (QA)**  
-- **Bhosale**:  
+- **Shrutika**:  
   Responsible for testing the product, reporting bugs, and ensuring that the project meets all quality standards.
 
 ### **Design Team (D)**  
-- **Charan**:  
+- **Hima sai**:  
   Focuses on creating visual designs, wireframes, and UI/UX elements.  
-- **Singaluri**:  
+- **Akash**:  
   Works on designing user interfaces and ensuring usability across the platform.  
-- **Gunupuru**:  
+- **Sidhartha**:  
   Contributes to the overall design strategy and works on layouts and graphics.
 
 ### **Technical Team (T)**  
@@ -21,7 +21,7 @@
   Leads technical development, ensuring proper architecture and coding practices.  
 - **Dindeswary**:  
   Focuses on coding and developing features based on the requirements.  
-- **Kaippa**:  
+- **Abhinav**:  
   Works on implementing technical features and maintaining system stability.  
 - **Sahaj**:  
   Assists in backend development, handling tasks like database management and server-side logic.
